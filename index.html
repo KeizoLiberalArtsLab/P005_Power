@@ -5,9 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>パワー測定ラボ — 荷物を5 m運ぼう</title>
   <link rel="stylesheet" href="style.css?v=power-equation-color-2">
+<style id="physics-playground-header">
+.pp-series-header{display:block}
+.pp-series-header .pp-series-row{display:flex;justify-content:space-between;align-items:center;gap:clamp(8px,2vw,16px)}
+.pp-series-header .pp-series-label{color:#117061;font:750 .78rem/1.3 system-ui,-apple-system,sans-serif;letter-spacing:.12em;margin:0}
+.pp-series-header .pp-series-logo{display:block;flex:none;width:clamp(110px,18vw,160px);max-width:40%;height:auto}
+.pp-series-header .pp-series-title,.pp-series-header + .pp-series-title{color:#193246;font-size:clamp(1.55rem,4vw,2.5rem);font-weight:750;line-height:1.15;letter-spacing:-.02em;margin:.35rem 0 .45rem}
+.pp-series-header.pp-series-light{background:#f2f6f8;color:#193246}
+.pp-series-header.pp-series-light>p{color:#436374}
+.pp-series-header.pp-series-dark .pp-series-label{color:#6ee6d2}
+.pp-series-header.pp-series-dark .pp-series-title{color:#f0f6f3}
+.pp-series-header.pp-series-dark .pp-series-logo{background:#f2f6f8;border-radius:6px;padding:3px}
+@media(max-width:420px){.pp-series-header .pp-series-label{font-size:.7rem;letter-spacing:.08em}}
+</style>
 </head>
 <body>
-<style>.brandbar{display:flex;justify-content:space-between;align-items:center;gap:16px}.university-logo{display:block;width:clamp(110px,18vw,160px);height:auto;flex-shrink:0}.university-logo{background:#f2f6f8;border-radius:4px;padding:5px}</style><header><div class="brandbar"><p class="eyebrow">PHYSICS PLAYGROUND / 05</p><img class="university-logo" src="assets/hokusho-university.png" alt="北翔大学 HOKUSHO UNIVERSITY" width="2172" height="724"></div><h1>パワー測定ラボ</h1><p>荷物を5 m先まで運ぶ時間から、平均パワーを求めます。</p></header>
+<style>.brandbar{display:flex;justify-content:space-between;align-items:center;gap:16px}.university-logo{display:block;width:clamp(110px,18vw,160px);height:auto;flex-shrink:0}.university-logo{background:#f2f6f8;border-radius:4px;padding:5px}</style><header class="pp-series-header pp-series-light"><div class="brandbar pp-series-row"><p class="eyebrow pp-series-label">PHYSICS PLAYGROUND / 05</p><img class="university-logo pp-series-logo" src="assets/hokusho-university.png" alt="北翔大学 HOKUSHO UNIVERSITY" width="2172" height="724"></div><h1 class="pp-series-title">パワー測定ラボ</h1><p>荷物を5 m先まで運ぶ時間から、平均パワーを求めます。</p></header>
 <main>
   <section class="panel intro"><div><h2>荷物を5 m先まで運ぼう</h2><p>荷物のイラストをマウスやタッチで右へドラッグしてください。動かし始めた瞬間に計測を開始し、5 m地点に着くと止まります。</p></div><div class="fixed-values"><span>加える力</span><strong>50 N</strong><span>移動距離</span><strong>5.0 m</strong></div></section>
   <section class="panel activity">
